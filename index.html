@@ -1,0 +1,211 @@
+<!DOCTYPE html><html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Startup & Portfolio</title>
+  <style>
+    :root {
+      --bg: #0b0d10;
+      --bg-elev: #12151a;
+      --text: #e6eaf2;
+      --muted: #a8b0be;
+      --brand: #4f46e5;
+      --brand-2: #22d3ee;
+      --stroke: #1f2430;
+      --shadow: 0 10px 30px rgba(0,0,0,.25);
+    }
+    :root.light {
+      --bg: #f7f8fb;
+      --bg-elev: #ffffff;
+      --text: #0f172a;
+      --muted: #52607a;
+      --brand: #4338ca;
+      --brand-2: #0891b2;
+      --stroke: #e6e9ef;
+      --shadow: 0 12px 40px rgba(2,6,23,.12);
+    }
+    body {
+      margin: 0;
+      font-family: sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      transition: background 0.5s ease, color 0.5s ease;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+      background: var(--bg-elev);
+      border-bottom: 1px solid var(--stroke);
+      box-shadow: var(--shadow);
+    }
+    h1 {
+      font-size: 1.3rem;
+      font-weight: bold;
+    }
+    .theme-toggle {
+      position: relative;
+      width: 60px;
+      height: 30px;
+      background: var(--stroke);
+      border-radius: 30px;
+      cursor: pointer;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      display: flex;
+      align-items: center;
+      transition: background 0.3s ease;
+    }
+    .toggle-circle {
+      position: absolute;
+      width: 26px;
+      height: 26px;
+      background: var(--bg-elev);
+      border-radius: 50%;
+      top: 2px;
+      left: 2px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      transition: left 0.3s ease, transform 0.3s ease, background 0.3s ease;
+    }
+    :root.light .toggle-circle {
+      left: 32px;
+      transform: rotate(180deg);
+    }
+    .section {
+      padding: 2rem;
+    }
+    .board {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .chip {
+      padding: 0.5rem 1rem;
+      border-radius: 12px;
+      background: var(--bg-elev);
+      border: 1px solid var(--stroke);
+      font-weight: bold;
+      box-shadow: var(--shadow);
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+    .project-card {
+      background: var(--bg-elev);
+      border: 1px solid var(--stroke);
+      border-radius: 12px;
+      padding: 1.5rem;
+      box-shadow: var(--shadow);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .project-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+    }
+    .project-title {
+      font-size: 1.2rem;
+      font-weight: bold;
+      margin-bottom: 0.5rem;
+    }
+    .project-desc {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 1rem;
+    }
+    .project-links a {
+      margin-right: 0.5rem;
+      padding: 0.4rem 0.8rem;
+      border-radius: 8px;
+      text-decoration: none;
+      background: var(--brand);
+      color: white;
+      font-size: 0.85rem;
+      transition: background 0.3s ease;
+    }
+    .project-links a:hover {
+      background: var(--brand-2);
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      border-top: 1px solid var(--stroke);
+      margin-top: 2rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My Startup & Portfolio</h1>
+    <button id="themeToggle" class="theme-toggle">
+      <div class="toggle-circle" id="themeIcon">🌙</div>
+    </button>
+  </header>  <main>
+    <section class="section" id="skills">
+      <h2>Keahlian</h2>
+      <div class="board">
+        <div class="chip">📄 HTML</div>
+        <div class="chip">🎨 CSS</div>
+        <div class="chip">⚡ JavaScript</div>
+        <div class="chip">⚛️ React</div>
+        <div class="chip">🌿 Node.js</div>
+        <div class="chip">🐘 PostgreSQL</div>
+      </div>
+    </section><section class="section" id="projects">
+  <h2>Proyek Terpilih</h2>
+  <div class="projects-grid">
+    <div class="project-card">
+      <div class="project-title">SaaS Analytics Dashboard</div>
+      <div class="project-desc">Platform analitik modern untuk bisnis, dibangun dengan React, Node.js, dan PostgreSQL.</div>
+      <div class="project-links">
+        <a href="#" target="_blank">Lihat Demo</a>
+        <a href="#" target="_blank">Lihat Kode</a>
+      </div>
+    </div>
+    <div class="project-card">
+      <div class="project-title">Headless eCommerce</div>
+      <div class="project-desc">Toko online cepat dan fleksibel menggunakan Next.js, Stripe, dan CMS headless.</div>
+      <div class="project-links">
+        <a href="#" target="_blank">Lihat Demo</a>
+        <a href="#" target="_blank">Lihat Kode</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <h2>Hubungi Saya</h2>
+  <p><a href="https://wa.me/6282124643404?text=Halo!%20Saya%20tertarik%20dengan%20jasa%20Anda." target="_blank">WhatsApp</a></p>
+</section>
+
+  </main>  <footer>
+    © 2025 All Rights Reserved
+  </footer>  <script>
+    const root = document.documentElement;
+    const savedTheme = localStorage.getItem('theme');
+    if (savedTheme) {
+      root.classList.toggle('light', savedTheme === 'light');
+    }
+    updateThemeIcon();
+
+    document.getElementById('themeToggle').addEventListener('click', () => {
+      root.classList.toggle('light');
+      localStorage.setItem('theme', root.classList.contains('light') ? 'light' : 'dark');
+      updateThemeIcon();
+    });
+
+    function updateThemeIcon(){
+      const icon = document.getElementById('themeIcon');
+      icon.textContent = root.classList.contains('light') ? '🌞' : '🌙';
+    }
+  </script></body>
+</html>
